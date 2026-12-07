@@ -9,8 +9,6 @@
   <a href="#dataset-download"><img src="https://img.shields.io/badge/Dataset-4%20ZIP%20parts-yellow" alt="Dataset download"></a>
   &nbsp;&nbsp;
   <a href="#quick-start"><img src="https://img.shields.io/badge/Evaluation-VSR%C2%B2-blue" alt="VSR² evaluation quick start"></a>
-  &nbsp;&nbsp;
-  <a href="https://huggingface.co/datasets/Huorili/HM-Bench"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-orange" alt="HM-Bench on Hugging Face"></a>
 </div>
 
 ---
@@ -65,6 +63,7 @@ The repository includes the QA files for all 13 tasks. Download the four view ar
 | Data | Baidu Netdisk | Google Drive |
 |:---|:---:|:---:|
 | 🧊 Raw hyperspectral blocks | [Download](https://pan.baidu.com/s/167-4652sJaW1RujtNHGU4w?pwd=31yj) | [Download](https://drive.google.com/file/d/1Fhwh0AwEZmGOJZidRhXzR85HckTWH_rJ/view?usp=sharing) |
+| 📊 RGB images | [Download](https://pan.baidu.com/s/1FcbC1uex5SMD3514iALogg?pwd=r4gp) | [Download](https://drive.google.com/file/d/1ekR1ikPW0k9JPzA6uWn6FDdwtBolBAk5/view?usp=sharing) |
 | 🌈 PCA composite images | [Download](https://pan.baidu.com/s/1aaGZKu9632mFdUeqwHieGw?pwd=7viu) | [Download](https://drive.google.com/file/d/11-oS8Di_UsrEoUhldiMmN0eSrd-Io7Vv/view?usp=sharing) |
 | 📄 Structured spectral reports | [Download](https://pan.baidu.com/s/1HxTtvBoTqn7F5TJrRID73Q?pwd=3yae) | [Download](https://drive.google.com/file/d/1jpwuMp0hTRA5Cr_0unjPz3h1gKXEH7Gh/view?usp=sharing) |
 
