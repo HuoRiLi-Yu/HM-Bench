@@ -1,0 +1,3232 @@
+{
+  "data": [
+    {
+      "item_id": 1,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_67_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_67_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_67_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_67_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_67/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_67/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 2,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_52_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_52_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_52_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_52_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_52/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_52/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 3,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_58_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_58_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_58_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_58_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_58/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_58/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 4,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_90_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_90_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_90_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_90_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_90/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_90/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 5,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_95_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_95_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_95_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_95_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_95/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_95/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 6,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_70_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_70_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_70_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_70_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_70/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_70/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 7,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_50_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_50_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_50_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_50_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_50/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_50/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 8,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_43_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_43_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_43_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_43_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_43/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_43/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 9,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_60_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_60_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_60_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_60_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_60/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_60/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 10,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_10_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_10_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_10_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_10_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_10/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_10/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 11,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_62_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_62_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_62_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_62_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_62/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_62/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 12,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_38_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_38_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_38_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_38_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_38/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_38/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 13,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_37_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_37_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_37_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_37_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_37/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_37/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 14,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_19_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_19_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_19_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_19_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_19/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_19/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 15,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_49_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_49_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_49_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_49_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_49/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_49/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 16,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_39_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_39_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_39_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_39_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_39/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_39/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 17,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_18_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_18_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_18_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_18_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_18/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_18/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 18,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_20_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_20_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_20_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_20_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_20/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_20/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 19,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_54_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_54_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_54_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_54_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_54/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_54/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 20,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_74_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_74_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_74_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_74_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_74/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_74/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 21,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_47_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_47_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_47_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_47_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_47/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_47/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 22,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_12_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_12_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_12_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_12_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_12/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_12/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 23,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_71_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_71_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_71_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_71_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_71/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_71/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 24,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_2_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_2_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_2_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_2_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_2/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_2/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 25,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_44_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_44_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_44_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_44_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_44/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_44/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 26,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_104_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_104_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_104_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_104_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_104/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_104/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 27,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_33_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_33_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_33_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_33_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_33/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_33/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 28,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_65_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_65_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_65_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_65_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_65/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_65/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 29,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_42_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_42_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_42_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_42_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_42/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_42/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 30,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_72_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_72_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_72_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_72_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_72/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_72/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 31,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_80_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_80_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_80_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_80_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_80/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_80/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 32,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_9_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_9_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_9_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_9_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_9/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_9/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 33,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_25_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_25_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_25_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_25_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_25/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_25/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 34,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_17_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_17_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_17_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_17_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_17/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_17/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 35,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_57_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_57_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_57_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_57_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_57/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_57/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 36,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_45_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_45_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_45_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_45_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_45/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_45/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 37,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_36_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_36_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_36_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_36_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_36/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_36/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 38,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_103_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_103_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_103_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_103_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_103/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_103/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 39,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_11_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_11_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_11_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_11_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_11/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_11/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 40,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_82_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_82_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_82_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_82_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_82/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_82/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 41,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_63_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_63_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_63_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_63_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_63/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_63/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 42,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_81_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_81_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_81_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_81_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_81/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_81/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 43,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_68_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_68_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_68_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_68_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_68/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_68/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 44,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_73_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_73_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_73_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_73_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_73/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_73/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 45,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_1_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_1_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_1_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_1_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_1/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_1/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 46,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_96_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_96_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_96_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_96_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_96/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_96/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 47,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_35_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_35_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_35_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_35_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_35/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_35/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 48,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_88_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_88_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_88_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_88_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_88/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_88/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 49,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_64_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_64_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_64_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_64_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_64/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_64/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 50,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_59_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_59_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_59_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_59_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_59/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_59/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 51,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_66_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_66_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_66_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_66_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_66/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_66/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 52,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_53_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_53_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_53_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_53_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_53/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_53/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 53,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_89_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_89_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_89_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_89_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_89/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_89/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 54,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_51_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_51_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_51_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_51_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_51/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_51/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 55,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_46_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_46_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_46_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_46_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_46/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_46/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 56,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_61_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_61_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_61_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_61_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_61/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_61/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 57,
+      "question": "Comparing 2004 and 2007, did the average spectral intensity in the changed area Increase or Decrease?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/Hermiston_2004/hermiston_blk_69_band_rgb.png",
+        "data/RGB/Hermiston_2007/hermiston_blk_69_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/Hermiston_2004/hermiston_blk_69_pca12.png",
+        "data/data_PCA_image/Hermiston_2007/hermiston_blk_69_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/Hermiston_2004/hermiston_blk_69/objective_report.txt",
+        "data/hsi_reports/Hermiston_2007/hermiston_blk_69/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 58,
+      "question": "Classify the type of change observed in block 5 compared to typical urban blocks.",
+      "options": {
+        "A": "Deforestation",
+        "B": "Urban sprawl",
+        "C": "Water presence",
+        "D": "Road construction",
+        "E": "Building demolition",
+        "F": "Vegetation recovery"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": "data/RGB/Houston_18/block_5_band_rgb.png",
+      "pca_path": "data/data_PCA_image/Houston_18/block_5_pca12.png",
+      "report_path": "data/hsi_reports/Houston_18/block_5/objective_report.txt"
+    },
+    {
+      "item_id": 59,
+      "question": "Classify the type of environmental change in block 14.",
+      "options": {
+        "A": "Deforestation",
+        "B": "Urban expansion",
+        "C": "Moderate development",
+        "D": "Vegetation recovery",
+        "E": "Water body formation",
+        "F": "Industrial development"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": "data/RGB/Houston_18/block_14_band_rgb.png",
+      "pca_path": "data/data_PCA_image/Houston_18/block_14_pca12.png",
+      "report_path": "data/hsi_reports/Houston_18/block_14/objective_report.txt"
+    },
+    {
+      "item_id": 60,
+      "question": "Classify the type of environmental transition in block 9.",
+      "options": {
+        "A": "Rural to urban",
+        "B": "Low to high density non-residential",
+        "C": "Vegetation to bare soil",
+        "D": "Water to land",
+        "E": "Residential to commercial",
+        "F": "No transition"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": "data/RGB/Houston_18/block_9_band_rgb.png",
+      "pca_path": "data/data_PCA_image/Houston_18/block_9_pca12.png",
+      "report_path": "data/hsi_reports/Houston_18/block_9/objective_report.txt"
+    },
+    {
+      "item_id": 61,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_01_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_01_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_01_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_01_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_01/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_01/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 62,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_01_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_01_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_01_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_01_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_01/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_01/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 63,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_01_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_01_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_01_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_01_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_01/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_01/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 64,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "E",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_02_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_02_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_02_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_02_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_02/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_02/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 65,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_02_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_02_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_02_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_02_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_02/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_02/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 66,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_02_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_02_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_02_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_02_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_02/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_02/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 67,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_03_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_03_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_03_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_03_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_03/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_03/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 68,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_03_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_03_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_03_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_03_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_03/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_03/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 69,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_03_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_03_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_03_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_03_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_03/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_03/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 70,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_04_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_04_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_04_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_04_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_04/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_04/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 71,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_04_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_04_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_04_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_04_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_04/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_04/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 72,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_04_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_04_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_04_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_04_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_04/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_04/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 73,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "E",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_05_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_05_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_05_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_05_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_05/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_05/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 74,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_05_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_05_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_05_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_05_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_05/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_05/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 75,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_05_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_05_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_05_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_05_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_05/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_05/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 76,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_06_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_06_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_06_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_06_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_06/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_06/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 77,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_06_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_06_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_06_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_06_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_06/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_06/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 78,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_06_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_06_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_06_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_06_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_06/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_06/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 79,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "E",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_07_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_07_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_07_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_07_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_07/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_07/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 80,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_07_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_07_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_07_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_07_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_07/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_07/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 81,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_07_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_07_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_07_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_07_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_07/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_07/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 82,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_08_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_08_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_08_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_08_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_08/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_08/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 83,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_08_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_08_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_08_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_08_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_08/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_08/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 84,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_08_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_08_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_08_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_08_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_08/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_08/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 85,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_09_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_09_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_09_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_09_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_09/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_09/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 86,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_09_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_09_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_09_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_09_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_09/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_09/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 87,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_09_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_09_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_09_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_09_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_09/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_09/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 88,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_10_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_10_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_10_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_10_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_10/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_10/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 89,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_10_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_10_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_10_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_10_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_10/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_10/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 90,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_10_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_10_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_10_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_10_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_10/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_10/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 91,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_11_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_11_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_11_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_11_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_11/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_11/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 92,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_11_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_11_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_11_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_11_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_11/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_11/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 93,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_11_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_11_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_11_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_11_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_11/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_11/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 94,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_12_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_12_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_12_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_12_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_12/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_12/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 95,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_12_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_12_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_12_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_12_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_12/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_12/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 96,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_12_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_12_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_12_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_12_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_12/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_12/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 97,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_13_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_13_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_13_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_13_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_13/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_13/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 98,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "B",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_13_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_13_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_13_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_13_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_13/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_13/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 99,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_13_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_13_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_13_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_13_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_13/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_13/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 100,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_14_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_14_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_14_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_14_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_14/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_14/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 101,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_14_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_14_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_14_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_14_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_14/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_14/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 102,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_14_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_14_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_14_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_14_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_14/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_14/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 103,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_15_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_15_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_15_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_15_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_15/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_15/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 104,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_15_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_15_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_15_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_15_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_15/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_15/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 105,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_15_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_15_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_15_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_15_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_15/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_15/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 106,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_16_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_16_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_16_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_16_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_16/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_16/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 107,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_16_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_16_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_16_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_16_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_16/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_16/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 108,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_16_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_16_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_16_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_16_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_16/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_16/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 109,
+      "question": "Which land cover type was the most stable from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Grass Healthy",
+        "B": "Grass Stressed",
+        "C": "Asphalt",
+        "D": "Concrete",
+        "E": "Bare Soil",
+        "F": "Water",
+        "G": "No change in any type"
+      },
+      "answer": "A",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_17_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_17_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_17_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_17_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_17/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_17/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 110,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_17_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_17_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_17_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_17_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_17/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_17/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 111,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_17_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_17_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_17_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_17_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_17/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_17/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 112,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_18_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_18_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_18_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_18_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_18/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_18/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 113,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_18_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_18_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_18_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_18_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_18/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_18/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 114,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_18_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_18_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_18_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_18_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_18/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_18/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 115,
+      "question": "Which land cover type conversion was the most frequent from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Vegetation → Artificial",
+        "B": "Vegetation → Bare Soil",
+        "C": "Bare Soil → Artificial",
+        "D": "Bare Soil → Vegetation",
+        "E": "Artificial → Vegetation",
+        "F": "Other conversion",
+        "G": "No significant conversion"
+      },
+      "answer": "F",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_19_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_19_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_19_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_19_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_19/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_19/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 116,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_19_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_19_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_19_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_19_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_19/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_19/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 117,
+      "question": "How did the area of artificial surfaces (Asphalt + Concrete) change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increased",
+        "B": "Slight increased",
+        "C": "Stable",
+        "D": "Slight decreased",
+        "E": "Significant decreased",
+        "F": "No vegetation in both years"
+      },
+      "answer": "E",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_19_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_19_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_19_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_19_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_19/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_19/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 118,
+      "question": "Was there a significant land cover change related to Water in this block?",
+      "options": {
+        "A": "Yes, water area increased",
+        "B": "Yes, water area decreased",
+        "C": "No significant change in water area",
+        "D": "No Water in either year"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_20_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_20_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_20_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_20_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_20/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_20/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 119,
+      "question": "What was the overall trend of vegetation (Grass Healthy + Grass Stressed) from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Significant increase",
+        "B": "Slight increase",
+        "C": "Stable",
+        "D": "Slight decrease",
+        "E": "Significant decrease",
+        "F": "No vegetation in both years"
+      },
+      "answer": "C",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_20_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_20_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_20_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_20_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_20/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_20/objective_report.txt"
+      ]
+    },
+    {
+      "item_id": 120,
+      "question": "What was the dominant direction of land cover change from 2013 to 2014 in this block?",
+      "options": {
+        "A": "Naturalization (artificial → natural/vegetation)",
+        "B": "Urbanization (natural/vegetation → artificial)",
+        "C": "Bare soil expansion",
+        "D": "Bare soil reduction",
+        "E": "Vegetation health degradation",
+        "F": "Vegetation health recovery",
+        "G": "Mixed/no dominant direction"
+      },
+      "answer": "D",
+      "task_type": "Change Statistical Analysis",
+      "level1_id": 2,
+      "level2_id": 6,
+      "level3_id": 13,
+      "rgb_path": [
+        "data/RGB/santaBarbara_2013/block_20_band_rgb.png",
+        "data/RGB/santaBarbara_2014/block_20_band_rgb.png"
+      ],
+      "pca_path": [
+        "data/data_PCA_image/santaBarbara_2013/block_20_pca12.png",
+        "data/data_PCA_image/santaBarbara_2014/block_20_pca12.png"
+      ],
+      "report_path": [
+        "data/hsi_reports/santaBarbara_2013/block_20/objective_report.txt",
+        "data/hsi_reports/santaBarbara_2014/block_20/objective_report.txt"
+      ]
+    }
+  ]
+}
